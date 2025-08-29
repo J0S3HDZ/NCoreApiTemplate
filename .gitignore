@@ -1,0 +1,27 @@
+# Build folders
+/bin/
+/obj/
+*.exe
+*.dll
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE folders
+.vs/
+.vscode/
+
+# Local config / secrets
+appsettings.Development.json
+appsettings.Local.json
+
+# Logs and temp
+*.log
+*.tmp
+
+# NuGet packages
+packages/
+*.nupkg
